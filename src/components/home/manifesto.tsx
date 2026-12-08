@@ -5,6 +5,8 @@ import { useRef } from "react";
 
 import { site } from "@/data/site";
 
+const MIN_LINE_OPACITY = 0.38;
+
 /** Indentation rhythm for each line: an intentional, off-grid cadence. */
 const OFFSETS = ["lg:pl-0", "lg:pl-[14%]", "lg:pl-[6%]", "lg:pl-[28%]"];
 
@@ -20,7 +22,8 @@ type LineProps = {
 function ManifestoLine({ text, index, total, progress, isFinal, reduceMotion }: LineProps) {
   const start = index / (total + 1);
   const end = start + 1 / (total + 1);
-  const opacity = useTransform(progress, [start, end], [reduceMotion ? 1 : 0.14, 1]);
+  // The resting state stays legible (≥3:1 for display text) for anyone who pauses.
+  const opacity = useTransform(progress, [start, end], [reduceMotion ? 1 : MIN_LINE_OPACITY, 1]);
   const x = useTransform(progress, [start, end], [reduceMotion ? 0 : -16, 0]);
 
   return (
@@ -46,7 +49,7 @@ export function Manifesto() {
           <h2 id="manifesto-title" className="eyebrow text-ivory/60">
             Our philosophy
           </h2>
-          <p className="text-micro uppercase text-ivory/45">{site.coordinates}</p>
+          <p className="text-micro uppercase text-ivory/60">{site.coordinates}</p>
         </div>
 
         <div className="mt-16 space-y-2 lg:mt-24 lg:space-y-4">

@@ -188,7 +188,13 @@ export function ShopView() {
           </div>
         </aside>
 
-        <section aria-label="Results" className={`lg:col-span-9 transition-opacity duration-300 ${isPending ? "opacity-60" : ""}`}>
+        <section
+          aria-labelledby="results-heading"
+          className={`lg:col-span-9 transition-opacity duration-300 ${isPending ? "opacity-60" : ""}`}
+        >
+          <h2 id="results-heading" className="sr-only">
+            Results
+          </h2>
           {listings.length > 0 ? (
             <ul className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:grid-cols-3 lg:gap-x-8">
               {listings.map((listing, index) => (
