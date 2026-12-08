@@ -65,12 +65,12 @@ export function ProductDetail({ product, initialColorId, categoryLabel }: Produc
 
   return (
     <div className="lg:grid lg:grid-cols-12 lg:gap-x-10">
-      <div className="lg:col-span-7 lg:pl-[var(--spacing-gutter)]">
+      <div className="lg:col-span-7 lg:pl-gutter">
         <ProductGallery key={color.id} images={gallery} productName={product.name} />
       </div>
 
       <div className="container-site pt-8 lg:col-span-5 lg:px-0 lg:pt-0">
-        <div className="lg:sticky lg:top-28 lg:pr-[var(--spacing-gutter)]">
+        <div className="lg:sticky lg:top-28 lg:pr-gutter">
           <nav aria-label="Breadcrumb" className="text-label text-mute">
             <ol className="flex flex-wrap items-center gap-2">
               <li>

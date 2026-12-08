@@ -129,8 +129,8 @@ export function CheckoutForm({ paymentsEnabled }: { paymentsEnabled: boolean }) 
   };
 
   return (
-    <div className="grid gap-12 lg:grid-cols-12 lg:gap-x-12">
-      <form onSubmit={handleSubmit} noValidate className="space-y-14 lg:col-span-7">
+    <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-x-12">
+      <form onSubmit={handleSubmit} noValidate className="min-w-0 space-y-14 lg:col-span-7">
         <fieldset className="space-y-6">
           <legend className="mb-6 font-serif text-title font-light">Contact</legend>
           <Field name="email" label="Email" error={errors.email}>
@@ -231,7 +231,7 @@ export function CheckoutForm({ paymentsEnabled }: { paymentsEnabled: boolean }) 
         </div>
       </form>
 
-      <div className="lg:col-span-5">
+      <div className="min-w-0 lg:col-span-5">
         <div className="lg:sticky lg:top-28">
           <OrderSummary order={order} />
         </div>

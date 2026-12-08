@@ -64,7 +64,7 @@ export function ImageZoom({ images, index, onIndexChange, onClose, productName }
             if (event.key === "ArrowLeft") go(-1);
           }}
         >
-          <div className="flex h-16 shrink-0 items-center justify-between px-[var(--spacing-gutter)]">
+          <div className="flex h-16 shrink-0 items-center justify-between px-gutter">
             <p className="text-label tabular-nums text-mute">
               {index + 1} / {images.length}
             </p>

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function ShopPage() {
   return (
-    <div className="pb-[var(--spacing-section)]">
+    <div className="pb-section">
       <PageHeader eyebrow="The collection" title="Every piece, made by hand." />
       {/* Filters live in the URL; the boundary keeps the page shell static. */}
       <Suspense fallback={<ShopSkeleton />}>

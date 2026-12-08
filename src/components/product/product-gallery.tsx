@@ -44,7 +44,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
                 type="button"
                 onClick={() => setZoomIndex(index)}
                 style={style}
-                className="group relative block aspect-[4/5] w-full overflow-hidden bg-paper lg:aspect-[var(--ar)] lg:cursor-zoom-in"
+                className="group relative block aspect-4/5 w-full overflow-hidden bg-paper lg:aspect-[var(--ar)] lg:cursor-zoom-in"
                 aria-label={`Zoom image ${index + 1} of ${images.length}`}
               >
                 <BrandImage
@@ -53,7 +53,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
                   priority={index === 0}
                   quality={90}
                   sizes={isWide ? "(min-width: 1024px) 55vw, 100vw" : "(min-width: 1024px) 28vw, 100vw"}
-                  className="object-contain transition-transform duration-[1400ms] ease-luxe lg:object-cover lg:group-hover:scale-[1.02]"
+                  className="object-contain transition-transform duration-1400 ease-luxe lg:object-cover lg:group-hover:scale-[1.02]"
                 />
                 <span className="absolute right-4 bottom-4 hidden size-10 items-center justify-center rounded-full bg-ivory/85 opacity-0 backdrop-blur-sm transition-opacity duration-500 group-hover:opacity-100 lg:inline-flex">
                   <ZoomIn className="size-4" strokeWidth={1.25} aria-hidden="true" />

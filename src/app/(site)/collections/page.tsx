@@ -16,7 +16,7 @@ export default function CollectionsPage() {
   const collections = getCollections();
 
   return (
-    <div className="pb-[var(--spacing-section)]">
+    <div className="pb-section">
       <PageHeader
         eyebrow="Collections"
         title="Three expressions of one quiet standard."
@@ -33,7 +33,7 @@ export default function CollectionsPage() {
                 className="group grid items-center gap-10 lg:grid-cols-12 lg:gap-x-10"
               >
                 <div
-                  className={`relative aspect-[4/5] overflow-hidden bg-paper lg:col-span-6 ${
+                  className={`relative aspect-4/5 overflow-hidden bg-paper lg:col-span-6 ${
                     isReversed ? "lg:order-2 lg:col-start-7" : ""
                   }`}
                 >
@@ -41,7 +41,7 @@ export default function CollectionsPage() {
                     image={collection.image}
                     fill
                     sizes="(min-width: 1024px) 48vw, 100vw"
-                    className="object-cover transition-transform duration-[1800ms] ease-luxe group-hover:scale-[1.04]"
+                    className="object-cover transition-transform duration-1800 ease-luxe group-hover:scale-[1.04]"
                   />
                 </div>
                 <div className={`lg:col-span-5 ${isReversed ? "lg:order-1 lg:col-start-1" : "lg:col-start-8"}`}>

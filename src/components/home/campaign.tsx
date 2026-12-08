@@ -5,10 +5,10 @@ import { images } from "@/data/images";
 
 export function Campaign() {
   return (
-    <section aria-labelledby="campaign-title" className="grain overflow-hidden py-[var(--spacing-section)]">
+    <section aria-labelledby="campaign-title" className="grain overflow-hidden py-section">
       <div className="container-site grid items-center gap-16 lg:grid-cols-12 lg:gap-x-10">
         <Reveal className="relative lg:col-span-7">
-          <div className="relative aspect-[4/5] overflow-hidden">
+          <div className="relative aspect-4/5 overflow-hidden">
             <BrandImage
               image={images.whiteTeeMonochrome}
               fill
@@ -17,7 +17,7 @@ export function Campaign() {
             />
           </div>
           {/* A second frame overlaps the first for depth, like a printed spread. */}
-          <div className="absolute -right-4 -bottom-12 hidden aspect-[4/5] w-[38%] overflow-hidden border-[10px] border-ivory shadow-[0_30px_60px_-30px_rgba(17,17,17,0.35)] sm:block lg:-right-16">
+          <div className="absolute -right-4 -bottom-12 hidden aspect-4/5 w-[38%] overflow-hidden border-[10px] border-ivory shadow-[0_30px_60px_-30px_rgba(17,17,17,0.35)] sm:block lg:-right-16">
             <BrandImage
               image={images.windowPlaces}
               fill

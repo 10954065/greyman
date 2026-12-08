@@ -31,7 +31,7 @@ export function ProductTile({ listing, sizes = DEFAULT_SIZES, priority = false }
 
   return (
     <article className="group/tile relative">
-      <div className="relative aspect-[4/5] overflow-hidden bg-paper">
+      <div className="relative aspect-4/5 overflow-hidden bg-paper">
         <Link href={href} tabIndex={-1} aria-hidden="true" className="absolute inset-0">
           <BrandImage
             image={image}
@@ -39,7 +39,7 @@ export function ProductTile({ listing, sizes = DEFAULT_SIZES, priority = false }
             sizes={sizes}
             priority={priority}
             alt=""
-            className="object-cover transition-transform duration-[1400ms] ease-luxe group-hover/tile:scale-[1.035]"
+            className="object-cover transition-transform duration-1400 ease-luxe group-hover/tile:scale-[1.035]"
           />
           {hoverImage && (
             <BrandImage

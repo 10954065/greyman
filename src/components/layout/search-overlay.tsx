@@ -131,7 +131,7 @@ export function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                     {results.map((listing) => (
                       <li key={`${listing.product.slug}-${listing.color.id}`}>
                         <Link href={listing.href} onClick={close} className="group block">
-                          <div className="relative aspect-[4/5] overflow-hidden bg-paper">
+                          <div className="relative aspect-4/5 overflow-hidden bg-paper">
                             <BrandImage
                               image={listing.image}
                               fill

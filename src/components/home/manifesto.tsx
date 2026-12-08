@@ -40,7 +40,7 @@ export function Manifesto() {
   const lines = site.manifesto;
 
   return (
-    <section ref={ref} aria-labelledby="manifesto-title" className="bg-ink py-[var(--spacing-section)] text-ivory">
+    <section ref={ref} aria-labelledby="manifesto-title" className="bg-ink py-section text-ivory">
       <div className="container-site">
         <div className="flex items-center justify-between border-b border-ivory/15 pb-6">
           <h2 id="manifesto-title" className="eyebrow text-ivory/60">

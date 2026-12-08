@@ -2,8 +2,8 @@
 export function ProductSkeleton() {
   return (
     <div aria-hidden="true" className="animate-pulse lg:grid lg:grid-cols-12 lg:gap-x-10 lg:pt-6">
-      <div className="aspect-[4/5] bg-stone lg:col-span-7 lg:ml-[var(--spacing-gutter)] lg:aspect-square" />
-      <div className="container-site space-y-5 pt-8 lg:col-span-5 lg:px-0 lg:pt-0 lg:pr-[var(--spacing-gutter)]">
+      <div className="aspect-4/5 bg-stone lg:col-span-7 lg:ml-gutter lg:aspect-square" />
+      <div className="container-site space-y-5 pt-8 lg:col-span-5 lg:px-0 lg:pt-0 lg:pr-gutter">
         <div className="h-3 w-24 bg-stone" />
         <div className="mt-10 h-12 w-2/3 bg-stone" />
         <div className="h-4 w-1/2 bg-stone" />

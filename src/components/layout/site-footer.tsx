@@ -12,7 +12,7 @@ export function SiteFooter() {
             <p className="font-serif text-title font-light leading-tight">
               Made slowly. Made imperfectly. Made by a human.
             </p>
-            <p className="mt-6 text-label uppercase tracking-[0.2em] text-ivory/60">
+            <p className="mt-6 text-label uppercase tracking-wide text-ivory/60">
               {site.origin} · {site.coordinates}
             </p>
           </div>
@@ -52,7 +52,7 @@ export function SiteFooter() {
 
         <p
           aria-hidden="true"
-          className="wordmark mt-24 select-none text-center text-[clamp(2.5rem,11vw,10rem)] leading-none font-extralight text-ivory/90"
+          className="wordmark mt-24 select-none text-center text-[clamp(1.75rem,9.5vw,10rem)] leading-none font-extralight text-ivory/90"
         >
           Greyman
         </p>

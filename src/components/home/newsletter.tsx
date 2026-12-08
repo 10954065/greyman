@@ -48,7 +48,7 @@ export function Newsletter() {
   const hasError = status.kind === "error";
 
   return (
-    <section aria-labelledby="newsletter-title" className="border-t border-line py-[var(--spacing-section)]">
+    <section aria-labelledby="newsletter-title" className="border-t border-line py-section">
       <div className="container-site grid gap-12 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-6">
           <p className="eyebrow text-mute">Correspondence</p>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function CheckoutPage() {
   return (
-    <div className="pb-[var(--spacing-section)]">
+    <div className="pb-section">
       <PageHeader eyebrow="Checkout" title="Almost yours." />
       <div className="container-site">
         <CheckoutForm paymentsEnabled={isPaystackConfigured()} />

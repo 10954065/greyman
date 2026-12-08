@@ -168,8 +168,10 @@
     font-weight: 300;
     letter-spacing: var(--tracking-wordmark);
     text-transform: uppercase;
-    /* Visually re-centre: tracking adds trailing space after the last glyph. */
-    margin-right: calc(var(--tracking-wordmark) * -1);
+    /* Visually re-centre: tracking adds trailing space after the last glyph,
+       so balance it on the left. Padding (not a negative margin) never
+       pushes the box past its container. */
+    padding-left: var(--tracking-wordmark);
   }
 
   .eyebrow {

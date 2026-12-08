@@ -64,7 +64,7 @@ async function ProductContent({ params }: { params: Promise<Params> }) {
   return (
     <>
       <ProductJsonLd product={product} color={color} />
-      <div className="pb-[var(--spacing-section)] lg:pt-6">
+      <div className="pb-section lg:pt-6">
         <ProductDetail product={product} initialColorId={color.id} categoryLabel={categoryLabel} />
       </div>
       <RelatedProducts product={product} />

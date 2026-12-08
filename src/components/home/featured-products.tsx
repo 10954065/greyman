@@ -8,7 +8,7 @@ export function FeaturedProducts() {
   const listings = toListings(getFeaturedProducts());
 
   return (
-    <section aria-labelledby="featured-title" className="border-t border-line bg-paper py-[var(--spacing-section)]">
+    <section aria-labelledby="featured-title" className="border-t border-line bg-paper py-section">
       <div className="container-site">
         <Reveal className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
           <div>

@@ -89,7 +89,7 @@ export function ShopView() {
   return (
     <div className="container-site">
       {/* Category tabs */}
-      <nav aria-label="Categories" className="no-scrollbar -mx-[var(--spacing-gutter)] overflow-x-auto px-[var(--spacing-gutter)]">
+      <nav aria-label="Categories" className="no-scrollbar -mx-gutter overflow-x-auto px-gutter">
         <ul className="flex gap-8 border-b border-line">
           {[{ category: null, label: "All" }, ...categories.map((c) => ({ category: c.category, label: c.categoryLabel }))].map(
             (tab) => {

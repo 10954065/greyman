@@ -9,7 +9,7 @@ export function RelatedProducts({ product }: { product: Product }) {
   if (listings.length === 0) return null;
 
   return (
-    <section aria-labelledby="related-title" className="border-t border-line py-[var(--spacing-section)]">
+    <section aria-labelledby="related-title" className="border-t border-line py-section">
       <div className="container-site">
         <Reveal>
           <p className="eyebrow text-mute">Complete the composition</p>

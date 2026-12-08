@@ -15,7 +15,7 @@ export function OrderSummary({ order }: { order: PricedOrder }) {
       <ul className="mt-6 divide-y divide-line">
         {order.lines.map((line) => (
           <li key={`${line.product.slug}-${line.colorId}-${line.size}`} className="flex gap-4 py-5">
-            <div className="relative aspect-[4/5] w-16 shrink-0 overflow-hidden bg-ivory">
+            <div className="relative aspect-4/5 w-16 shrink-0 overflow-hidden bg-ivory">
               <BrandImage image={imagesForColor(line.product, line.colorId)[0]} fill sizes="64px" className="object-cover" />
               <span className="absolute top-0 right-0 inline-flex size-5 items-center justify-center bg-ink text-[0.625rem] text-ivory tabular-nums">
                 {line.quantity}

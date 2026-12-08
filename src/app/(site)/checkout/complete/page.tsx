@@ -89,7 +89,7 @@ async function OrderStatus({ searchParams }: { searchParams: SearchParams }) {
 
 export default function CheckoutCompletePage({ searchParams }: { searchParams: SearchParams }) {
   return (
-    <div className="container-site py-[var(--spacing-section)]">
+    <div className="container-site py-section">
       <p className="eyebrow text-mute">Order status</p>
       <div className="mt-6">
         <Suspense fallback={<p className="text-body text-mute">Confirming your payment…</p>}>

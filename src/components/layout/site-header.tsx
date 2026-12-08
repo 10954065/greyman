@@ -56,7 +56,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
         >
           <nav
             aria-label="Primary"
-            className="container-site grid h-16 grid-cols-[1fr_auto_1fr] items-center lg:h-[4.5rem]"
+            className="container-site grid h-16 grid-cols-[1fr_auto_1fr] items-center lg:h-18"
           >
             <div className="flex items-center">
               <button

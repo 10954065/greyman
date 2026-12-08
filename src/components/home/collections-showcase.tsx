@@ -20,7 +20,7 @@ function CampaignFrame({ collection, index, aspect, sizes }: FrameProps) {
           image={collection.image}
           fill
           sizes={sizes}
-          className="object-cover transition-transform duration-[1800ms] ease-luxe group-hover:scale-[1.04]"
+          className="object-cover transition-transform duration-1800 ease-luxe group-hover:scale-[1.04]"
         />
       </div>
       <div className="mt-6 flex items-baseline justify-between gap-6">
@@ -41,7 +41,7 @@ export function CollectionsShowcase() {
   const [footwear, apparel, signature] = getCollections();
 
   return (
-    <section aria-labelledby="collections-title" className="py-[var(--spacing-section)]">
+    <section aria-labelledby="collections-title" className="py-section">
       <div className="container-site">
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <p className="eyebrow text-mute lg:col-span-3">The collections</p>
@@ -55,7 +55,7 @@ export function CollectionsShowcase() {
             <CampaignFrame
               collection={footwear}
               index={0}
-              aspect="aspect-[4/5]"
+              aspect="aspect-4/5"
               sizes="(min-width: 1024px) 55vw, 100vw"
             />
           </Reveal>
@@ -63,7 +63,7 @@ export function CollectionsShowcase() {
             <CampaignFrame
               collection={apparel}
               index={1}
-              aspect="aspect-[3/4]"
+              aspect="aspect-3/4"
               sizes="(min-width: 1024px) 40vw, 100vw"
             />
           </Reveal>
@@ -84,12 +84,12 @@ export function CollectionsShowcase() {
                 Explore {signature.name}
               </span>
             </div>
-            <div className="relative aspect-[4/5] overflow-hidden lg:col-span-5 lg:col-start-8">
+            <div className="relative aspect-4/5 overflow-hidden lg:col-span-5 lg:col-start-8">
               <BrandImage
                 image={signature.image}
                 fill
                 sizes="(min-width: 1024px) 38vw, 100vw"
-                className="object-cover transition-transform duration-[1800ms] ease-luxe group-hover:scale-[1.04]"
+                className="object-cover transition-transform duration-1800 ease-luxe group-hover:scale-[1.04]"
               />
             </div>
           </Link>

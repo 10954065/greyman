@@ -44,7 +44,7 @@ async function CollectionContent({ params }: { params: Promise<Params> }) {
             ))}
           </div>
         </div>
-        <div className="relative aspect-[4/5] overflow-hidden bg-paper lg:col-span-6 lg:col-start-7">
+        <div className="relative aspect-4/5 overflow-hidden bg-paper lg:col-span-6 lg:col-start-7">
           <BrandImage image={collection.image} fill priority sizes="(min-width: 1024px) 48vw, 100vw" className="object-cover" />
         </div>
       </section>
@@ -52,7 +52,7 @@ async function CollectionContent({ params }: { params: Promise<Params> }) {
       {collection.detailImage && (
         <Reveal className="container-site mt-24 lg:mt-36">
           <figure className="grid items-end gap-6 lg:grid-cols-12 lg:gap-x-10">
-            <div className="relative aspect-[4/5] overflow-hidden bg-paper lg:col-span-5 lg:col-start-2">
+            <div className="relative aspect-4/5 overflow-hidden bg-paper lg:col-span-5 lg:col-start-2">
               <BrandImage
                 image={collection.detailImage}
                 fill
@@ -91,7 +91,7 @@ async function CollectionContent({ params }: { params: Promise<Params> }) {
 
 export default function CollectionPage({ params }: { params: Promise<Params> }) {
   return (
-    <div className="pb-[var(--spacing-section)]">
+    <div className="pb-section">
       <Suspense fallback={<div className="container-site h-[80vh] animate-pulse bg-stone/40" aria-hidden="true" />}>
         <CollectionContent params={params} />
       </Suspense>

@@ -25,7 +25,7 @@ function BagLine({ line, onNavigate }: { line: PricedLine; onNavigate: () => voi
 
   return (
     <li className="flex gap-4 py-6">
-      <Link href={href} onClick={onNavigate} className="relative block aspect-[4/5] w-24 shrink-0 overflow-hidden bg-paper">
+      <Link href={href} onClick={onNavigate} className="relative block aspect-4/5 w-24 shrink-0 overflow-hidden bg-paper">
         <BrandImage image={image} fill sizes="96px" className="object-cover" />
       </Link>
       <div className="flex min-w-0 flex-1 flex-col">
@@ -85,13 +85,13 @@ export function BagDrawer() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="bag-title"
-            className="absolute inset-y-0 right-0 flex w-full max-w-[28rem] flex-col bg-ivory text-ink shadow-[0_0_60px_rgba(17,17,17,0.12)]"
+            className="absolute inset-y-0 right-0 flex w-full max-w-md flex-col bg-ivory text-ink shadow-[0_0_60px_rgba(17,17,17,0.12)]"
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.7, ease: EASE }}
           >
-            <header className="flex h-16 shrink-0 items-center justify-between border-b border-line px-6 lg:h-[4.5rem]">
+            <header className="flex h-16 shrink-0 items-center justify-between border-b border-line px-6 lg:h-18">
               <h2 id="bag-title" className="eyebrow">
                 Your bag {count > 0 && <span className="text-mute">({count})</span>}
               </h2>
@@ -134,7 +134,7 @@ export function BagDrawer() {
                   <button
                     type="button"
                     onClick={closeBag}
-                    className="mt-4 w-full py-2 text-center text-label uppercase tracking-[0.2em] text-mute"
+                    className="mt-4 w-full py-2 text-center text-label uppercase tracking-wide text-mute"
                   >
                     Continue shopping
                   </button>

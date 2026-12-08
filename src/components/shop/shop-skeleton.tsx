@@ -20,7 +20,7 @@ export function ShopSkeleton() {
         <ul className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:col-span-9 lg:grid-cols-3 lg:gap-x-8">
           {Array.from({ length: 6 }, (_, index) => (
             <li key={index}>
-              <div className="aspect-[4/5] bg-stone" />
+              <div className="aspect-4/5 bg-stone" />
               <div className="mt-4 h-4 w-2/3 bg-stone" />
               <div className="mt-2 h-3 w-1/3 bg-stone" />
             </li>
