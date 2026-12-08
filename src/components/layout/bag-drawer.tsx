@@ -10,7 +10,7 @@ import { DemoNote } from "@/components/ui/demo-note";
 import { QuantityStepper } from "@/components/ui/quantity-stepper";
 import { useModal } from "@/hooks/use-modal";
 import { useCart } from "@/lib/cart/cart-context";
-import { imagesForColor } from "@/lib/catalog/repository";
+import { imagesForColor, productHref } from "@/lib/catalog/repository";
 import type { PricedLine } from "@/lib/checkout/order";
 import { formatMoney } from "@/lib/money";
 
@@ -21,7 +21,7 @@ function BagLine({ line, onNavigate }: { line: PricedLine; onNavigate: () => voi
   const { colorId } = line;
   const cartLine = { productSlug: line.product.slug, colorId, size: line.size, quantity: line.quantity };
   const image = imagesForColor(line.product, colorId)[0];
-  const href = `/products/${line.product.slug}?color=${colorId}`;
+  const href = productHref(line.product, colorId);
 
   return (
     <li className="flex gap-4 py-6">

@@ -50,6 +50,17 @@ export function imagesForColor(product: Product, colorId: string): ImageAsset[] 
   return gallery.length ? gallery : product.images;
 }
 
+/** Canonical URL for a product, with a path segment for non-default colourways. */
+export function productHref(product: Product, colorId?: string): string {
+  const isDefault = !colorId || colorId === product.colors[0]?.id;
+  return isDefault ? `/products/${product.slug}` : `/products/${product.slug}/${colorId}`;
+}
+
+/** Resolves a colourway id from the URL, falling back to the default. */
+export function resolveColor(product: Product, colorId: string | undefined): ColorOption {
+  return product.colors.find((color) => color.id === colorId) ?? product.colors[0];
+}
+
 /** One shop tile per colourway, the way luxury houses merchandise. */
 export interface ProductListing {
   product: Product;
@@ -61,14 +72,14 @@ export interface ProductListing {
 
 export function toListings(items: readonly Product[]): ProductListing[] {
   return items.flatMap((product) =>
-    product.colors.map((color, index) => {
+    product.colors.map((color) => {
       const gallery = imagesForColor(product, color.id);
       return {
         product,
         color,
         image: gallery[0],
         hoverImage: gallery[1],
-        href: index === 0 ? `/products/${product.slug}` : `/products/${product.slug}?color=${color.id}`,
+        href: productHref(product, color.id),
       };
     }),
   );

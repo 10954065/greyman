@@ -16,6 +16,8 @@ import {
   getProducts,
   getRelatedProducts,
   imagesForColor,
+  productHref,
+  resolveColor,
   toListings,
 } from "@/lib/catalog/repository";
 
@@ -168,8 +170,19 @@ describe("repository", () => {
     const colourCount = all.reduce((sum, product) => sum + product.colors.length, 0);
     expect(listings).toHaveLength(colourCount);
     const stone = listings.find((listing) => listing.color.id === "stone");
-    expect(stone?.href).toBe("/products/aura-slide?color=stone");
+    expect(stone?.href).toBe("/products/aura-slide/stone");
     expect(stone?.image.colorId).toBe("stone");
+  });
+
+  it("builds canonical product URLs and resolves colourways safely", () => {
+    const aura = getProduct("aura-slide");
+    if (!aura) throw new Error("fixture missing");
+    expect(productHref(aura)).toBe("/products/aura-slide");
+    expect(productHref(aura, "cognac")).toBe("/products/aura-slide");
+    expect(productHref(aura, "stone")).toBe("/products/aura-slide/stone");
+    expect(resolveColor(aura, "stone").id).toBe("stone");
+    expect(resolveColor(aura, "violet").id).toBe("cognac");
+    expect(resolveColor(aura, undefined).id).toBe("cognac");
   });
 
   it("flags every product as demo data", () => {

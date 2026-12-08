@@ -9,6 +9,8 @@ export type CategorySlug = "footwear" | "apparel" | "signature";
 
 export type Currency = "GHS";
 
+export type SizeSystem = "eu-footwear" | "apparel" | "waist";
+
 export interface ImageAsset {
   /** Path under /public, e.g. /images/brand/aura-hero.jpg */
   src: string;
@@ -42,6 +44,8 @@ export interface Product {
   details: string[];
   care: string[];
   colors: ColorOption[];
+  /** How sizes are expressed, used to group size filters and pick the guide. */
+  sizeSystem: SizeSystem;
   sizes: string[];
   /** Sizes currently unavailable. DEMO inventory. */
   soldOutSizes: string[];
