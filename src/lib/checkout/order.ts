@@ -3,6 +3,7 @@ import type { Product } from "@/types/catalog";
 
 export interface PricedLine {
   product: Product;
+  colorId: string;
   colorName: string;
   size: string;
   quantity: number;
@@ -43,6 +44,7 @@ export function priceOrder(lines: readonly CartLine[], catalog: readonly Product
 
     priced.push({
       product,
+      colorId: color.id,
       colorName: color.name,
       size: line.size,
       quantity: line.quantity,

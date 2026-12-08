@@ -40,9 +40,10 @@
   --text-body: 0.9375rem;
   --text-body--line-height: 1.7;
 
-  --text-label: 0.6875rem;
-  --text-label--line-height: 1.4;
-  --text-label--letter-spacing: 0.2em;
+  /* Small functional text. Tracking is added only where it is uppercase. */
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.45;
+  --text-label--letter-spacing: 0.01em;
 
   --text-micro: 0.625rem;
   --text-micro--line-height: 1.4;
@@ -63,6 +64,42 @@
 
   /* Breakpoints (adds a small-phone tier) */
   --breakpoint-xs: 22.5rem;
+
+  /* Entrance animations run in CSS so they start before hydration. */
+  --animate-hero-image: hero-image 2.4s var(--ease-luxe) both;
+  --animate-rise: rise 1.3s var(--ease-luxe) both;
+  --animate-fade-up: fade-up 1.2s var(--ease-luxe) both;
+
+  @keyframes hero-image {
+    from {
+      opacity: 0.001;
+      transform: scale(1.08);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes rise {
+    from {
+      transform: translateY(110%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }
 
 @layer base {
@@ -137,9 +174,9 @@
 
   .eyebrow {
     font-family: var(--font-sans);
-    font-size: var(--text-label);
+    font-size: 0.6875rem;
     line-height: var(--text-label--line-height);
-    letter-spacing: var(--text-label--letter-spacing);
+    letter-spacing: var(--tracking-wide);
     text-transform: uppercase;
     font-weight: 500;
   }
