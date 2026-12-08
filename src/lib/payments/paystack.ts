@@ -84,6 +84,46 @@ export async function initializeTransaction(
   };
 }
 
+export type TransactionStatus = "success" | "failed" | "abandoned" | "pending" | "unknown";
+
+export interface VerifiedTransaction {
+  status: TransactionStatus;
+  reference: string;
+  /** Minor units. */
+  amount: number;
+  currency: string;
+  channel: string | null;
+}
+
+interface PaystackVerifyResponse {
+  status: boolean;
+  message: string;
+  data?: { status: string; reference: string; amount: number; currency: string; channel?: string };
+}
+
+const KNOWN_STATUSES: readonly TransactionStatus[] = ["success", "failed", "abandoned", "pending"];
+
+/** Confirms a transaction's outcome directly with Paystack (never trust the redirect alone). */
+export async function verifyTransaction(reference: string): Promise<VerifiedTransaction> {
+  const response = await fetch(`${PAYSTACK_API}/transaction/verify/${encodeURIComponent(reference)}`, {
+    headers: { Authorization: `Bearer ${requireSecretKey()}` },
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    cache: "no-store",
+  });
+  const payload = (await response.json()) as PaystackVerifyResponse;
+  if (!response.ok || !payload.status || !payload.data) {
+    throw new Error(`Paystack verify failed: ${payload.message ?? response.statusText}`);
+  }
+  const status = KNOWN_STATUSES.find((known) => known === payload.data?.status) ?? "unknown";
+  return {
+    status,
+    reference: payload.data.reference,
+    amount: payload.data.amount,
+    currency: payload.data.currency,
+    channel: payload.data.channel ?? null,
+  };
+}
+
 /**
  * Verifies the `x-paystack-signature` header: an HMAC-SHA512 of the raw
  * request body keyed with the secret key.
