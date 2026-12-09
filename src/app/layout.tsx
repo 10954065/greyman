@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 
 import { Providers } from "@/components/layout/providers";
+import { ScrollJumpButton } from "@/components/layout/scroll-jump-button";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { images } from "@/data/images";
 import { site } from "@/data/site";
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Providers>
           <div className="flex flex-1 flex-col">{children}</div>
           <SiteFooter />
+          <ScrollJumpButton />
         </Providers>
       </body>
     </html>

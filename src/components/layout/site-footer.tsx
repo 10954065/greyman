@@ -12,7 +12,8 @@ const LINK_CLASS =
 export function SiteFooter() {
   return (
     <footer className="bg-ink text-ivory">
-      <div className="container-site pt-20 pb-10 lg:pt-28">
+      {/* Bottom padding keeps the last line clear of the floating scroll-jump button. */}
+      <div className="container-site pt-20 pb-20 lg:pt-28 lg:pb-28">
         <div className="grid gap-14 lg:grid-cols-[1.2fr_2fr]">
           <div className="max-w-sm">
             <p className="font-serif text-title font-light leading-tight">
