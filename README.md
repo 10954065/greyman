@@ -1,4 +1,4 @@
-# GREYMAN — The New Luxury
+# GREYMAN: The New Luxury
 
 A digital flagship concept for **GREYMAN**, the Accra house of leather slides and refined apparel.
 *Made slowly. Made imperfectly. Made by a human.*
@@ -25,7 +25,7 @@ Designed and built by **Sunleon Router Enterprise** as a presentation to GREYMAN
 
 Verified on the production build: Lighthouse **100** accessibility, best practices and SEO on the
 homepage and product pages; mobile LCP ≈ **1.1s** (4× CPU, Fast 4G) with **zero layout shift**;
-no horizontal overflow at 320–1920px.
+no horizontal overflow at 320 to 1920px.
 
 ## Stack
 

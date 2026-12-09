@@ -13,7 +13,7 @@ export const site = {
   instagram: "https://www.instagram.com/greymanluxury/",
   instagramHandle: "@greymanluxury",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  announcement: "GREYMAN LUXURY — THE NEW LUXURY",
+  announcement: "GREYMAN LUXURY · THE NEW LUXURY",
   // Static so pages stay fully prerenderable (no request-time clock reads).
   copyrightYear: 2026,
   manifesto: ["Made slowly.", "Made imperfectly.", "Made by a human.", "The new luxury."],

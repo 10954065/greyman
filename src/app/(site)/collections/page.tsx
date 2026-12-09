@@ -46,7 +46,7 @@ export default function CollectionsPage() {
                 </div>
                 <div className={`lg:col-span-5 ${isReversed ? "lg:order-1 lg:col-start-1" : "lg:col-start-8"}`}>
                   <p className="eyebrow text-mute">
-                    <span className="tabular-nums">0{index + 1}</span> — {collection.eyebrow}
+                    <span className="tabular-nums">0{index + 1}</span> · {collection.eyebrow}
                   </p>
                   <h2 className="mt-5 font-serif text-headline font-light">{collection.name}</h2>
                   <p className="mt-3 font-serif text-title font-light italic text-charcoal">{collection.statement}</p>

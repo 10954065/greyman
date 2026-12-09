@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 /** Web app manifest: GREYMAN can be added to a phone's home screen. */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "GREYMAN — The New Luxury",
+    name: "GREYMAN | The New Luxury",
     short_name: "GREYMAN",
     description: site.description,
     start_url: "/",

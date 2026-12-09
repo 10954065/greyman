@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     description: `${product.descriptor}. ${product.description}`,
     alternates: { canonical: productHref(product, color.id) },
     openGraph: {
-      title: `${title} — GREYMAN`,
+      title: `${title} | GREYMAN`,
       description: product.description,
       images: [{ url: image.src, width: image.width, height: image.height, alt: image.alt }],
     },

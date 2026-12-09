@@ -29,7 +29,7 @@ const SIZE_GROUP_ORDER: readonly SizeSystem[] = ["eu-footwear", "apparel", "wais
 
 export const PRICE_RANGES: readonly PriceRange[] = [
   { id: "under-600", label: "Under GH₵600", min: null, max: 60_000 },
-  { id: "600-1200", label: "GH₵600 – GH₵1,200", min: 60_000, max: 120_000 },
+  { id: "600-1200", label: "GH₵600 to GH₵1,200", min: 60_000, max: 120_000 },
   { id: "over-1200", label: "Over GH₵1,200", min: 120_000, max: null },
 ];
 

@@ -25,8 +25,8 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "GREYMAN — The New Luxury",
-    template: "%s — GREYMAN",
+    default: "GREYMAN | The New Luxury",
+    template: "%s | GREYMAN",
   },
   description: site.description,
   applicationName: "GREYMAN",
@@ -34,14 +34,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "GREYMAN",
-    title: "GREYMAN — The New Luxury",
+    title: "GREYMAN | The New Luxury",
     description: site.description,
     locale: "en_GH",
     images: [{ url: images.atriumCampaign.src, width: 1200, height: 1600, alt: images.atriumCampaign.alt }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GREYMAN — The New Luxury",
+    title: "GREYMAN | The New Luxury",
     description: site.description,
   },
   formatDetection: { telephone: false },

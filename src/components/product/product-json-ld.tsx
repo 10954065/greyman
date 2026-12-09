@@ -13,7 +13,7 @@ export function ProductJsonLd({ product, color }: { product: Product; color: Col
   const data = {
     "@context": "https://schema.org",
     "@type": "Product",
-    name: `${product.name}${product.colors.length > 1 ? ` — ${color.name}` : ""}`,
+    name: `${product.name}${product.colors.length > 1 ? `, ${color.name}` : ""}`,
     description: product.description,
     image: imagesForColor(product, color.id).map((image) => new URL(image.src, site.url).toString()),
     brand: { "@type": "Brand", name: site.name },
