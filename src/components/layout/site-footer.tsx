@@ -12,7 +12,7 @@ export function SiteFooter() {
             <p className="font-serif text-title font-light leading-tight">
               Made slowly. Made imperfectly. Made by a human.
             </p>
-            <p className="mt-6 text-label uppercase tracking-wide text-ivory/60">
+            <p className="mt-6 eyebrow text-ivory/60">
               {site.origin} · {site.coordinates}
             </p>
           </div>
@@ -52,12 +52,12 @@ export function SiteFooter() {
 
         <p
           aria-hidden="true"
-          className="wordmark mt-24 select-none text-center text-[clamp(1.75rem,9.5vw,10rem)] leading-none font-extralight text-ivory/90"
+          className="wordmark mt-24 select-none text-center text-[clamp(1.75rem,9.5vw,10rem)] leading-none text-ivory/90"
         >
           Greyman
         </p>
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-ivory/15 pt-8 text-micro uppercase text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-4 border-t border-ivory/15 pt-8 eyebrow text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {site.copyrightYear} {site.legalName}. All rights reserved.
           </p>

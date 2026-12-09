@@ -53,7 +53,7 @@ export function Newsletter() {
         <div className="lg:col-span-6">
           <p className="eyebrow text-mute">Correspondence</p>
           <h2 id="newsletter-title" className="mt-5 font-serif text-headline font-light">
-            Stay close to Greyman.
+            Stay close to <em className="font-light">Greyman.</em>
           </h2>
           <p className="mt-6 max-w-md text-body text-charcoal">
             New pieces, studio notes and private releases, sent rarely and only when there is something worth saying.
@@ -99,7 +99,7 @@ export function Newsletter() {
                 <button
                   type="submit"
                   disabled={status.kind === "submitting"}
-                  className="inline-flex min-h-14 shrink-0 items-center gap-3 pl-4 text-label uppercase tracking-wide"
+                  className="inline-flex min-h-14 shrink-0 items-center gap-3 pl-4 eyebrow"
                 >
                   {status.kind === "submitting" ? "Sending" : "Subscribe"}
                   <ArrowRight className="size-4" strokeWidth={1.25} aria-hidden="true" />

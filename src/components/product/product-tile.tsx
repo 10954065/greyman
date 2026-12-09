@@ -65,7 +65,7 @@ export function ProductTile({ listing, sizes = DEFAULT_SIZES, priority = false }
                 className="bg-ivory/95 px-3 pt-3 pb-3 backdrop-blur-sm"
               >
                 <div className="mb-2 flex items-center justify-between">
-                  <p className="text-micro uppercase text-mute">Select size</p>
+                  <p className="eyebrow text-mute">Select size</p>
                   <button
                     type="button"
                     onClick={() => setIsPicking(false)}
@@ -99,7 +99,7 @@ export function ProductTile({ listing, sizes = DEFAULT_SIZES, priority = false }
                 <button
                   type="button"
                   onClick={() => setIsPicking(true)}
-                  className="hidden w-full translate-y-full bg-ivory/92 py-3.5 text-label uppercase tracking-wide backdrop-blur-sm transition-transform duration-500 ease-luxe group-hover/tile:translate-y-0 focus-visible:translate-y-0 lg:block"
+                  className="hidden w-full translate-y-full bg-ivory/92 py-3.5 eyebrow backdrop-blur-sm transition-transform duration-500 ease-luxe group-hover/tile:translate-y-0 focus-visible:translate-y-0 lg:block"
                 >
                   Quick add
                 </button>

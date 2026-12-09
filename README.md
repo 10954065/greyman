@@ -16,7 +16,7 @@ Designed and built by **Sunleon Router Enterprise** as a presentation to GREYMAN
 
 | Area | Highlights |
 | --- | --- |
-| **Homepage** | Full-viewport campaign hero, editorial collection frames, per-colourway product grid with quick add, scroll-driven manifesto, layered campaign spread, newsletter |
+| **Homepage** | Scroll-driven "window" hero that opens from a framed photograph to full bleed, typographic collections index with a cursor-follow preview, swipeable product rail with quick add, manifesto with inlaid imagery, parallax campaign spread, newsletter |
 | **Shop** | URL-driven filters (category, size, colour, price, availability), search and sorting; desktop sidebar, mobile bottom sheet |
 | **Product pages** | Prerendered URL per colourway, natural-proportion gallery, mobile carousel, zoom with pan, size guide, sold-out states, structured data |
 | **Bag & checkout** | Persistent bag synced across tabs; checkout for all 16 Ghana regions; server-side pricing; Paystack card + Mobile Money (MTN MoMo, Telecel Cash, AirtelTigo Money) |

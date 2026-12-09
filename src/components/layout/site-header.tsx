@@ -51,7 +51,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
           className={`border-b transition-[background-color,color,border-color] duration-700 ease-luxe ${
             isSolid
               ? "border-line bg-ivory/90 text-ink backdrop-blur-md backdrop-saturate-150"
-              : "border-transparent bg-transparent text-ivory"
+              : "border-transparent bg-transparent text-ink"
           }`}
         >
           <nav

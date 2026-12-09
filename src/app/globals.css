@@ -45,10 +45,6 @@
   --text-label--line-height: 1.45;
   --text-label--letter-spacing: 0.01em;
 
-  --text-micro: 0.625rem;
-  --text-micro--line-height: 1.4;
-  --text-micro--letter-spacing: 0.24em;
-
   --tracking-wordmark: 0.42em;
   --tracking-wide: 0.2em;
 
@@ -203,6 +199,33 @@
   .link-draw:focus-visible,
   .link-draw[aria-current="page"] {
     background-size: 100% 1px;
+  }
+
+  /*
+   * Hero window. `--p` (0 → 1, set from scroll) opens the frame from a
+   * centred window to full bleed. The resting window is defined per
+   * breakpoint so the composition holds from 320px to 1920px.
+   */
+  .hero-frame {
+    --frame-x: 15%;
+    --frame-y: 25%;
+    clip-path: inset(
+      calc(var(--frame-y) * (1 - var(--p, 0))) calc(var(--frame-x) * (1 - var(--p, 0)))
+    );
+  }
+
+  @media (min-width: 40rem) {
+    .hero-frame {
+      --frame-x: 28%;
+      --frame-y: 22%;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .hero-frame {
+      --frame-x: 33%;
+      --frame-y: 15%;
+    }
   }
 
   /* Fine paper grain for atmosphere on ivory sections. */

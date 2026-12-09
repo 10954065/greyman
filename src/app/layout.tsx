@@ -58,7 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
-          className="sr-only z-[60] bg-ink px-4 py-3 text-label uppercase tracking-wide text-ivory focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+          className="sr-only z-[60] bg-ink px-4 py-3 eyebrow text-ivory focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
         >
           Skip to content
         </a>

@@ -4,7 +4,7 @@ import type { ComponentProps, ReactNode } from "react";
 type Variant = "solid" | "outline" | "light" | "text";
 
 const BASE =
-  "group/btn inline-flex min-h-12 items-center justify-center gap-3 px-8 text-label font-medium uppercase tracking-wide transition-[background-color,color,border-color,opacity] duration-500 ease-luxe disabled:opacity-40";
+  "group/btn inline-flex min-h-12 items-center justify-center gap-3 px-8 eyebrow transition-[background-color,color,border-color,opacity] duration-500 ease-luxe disabled:opacity-40";
 
 const VARIANTS: Record<Variant, string> = {
   solid: "bg-ink text-ivory hover:bg-charcoal border border-ink",

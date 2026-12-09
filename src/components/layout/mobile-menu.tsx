@@ -100,7 +100,7 @@ export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
                 >
                   Instagram <ArrowUpRight className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
                 </a>
-                <p className="text-micro uppercase text-mute">{site.coordinates}</p>
+                <p className="eyebrow text-mute">{site.coordinates}</p>
               </div>
             </motion.div>
           </nav>

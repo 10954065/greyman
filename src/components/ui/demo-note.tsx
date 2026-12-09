@@ -12,7 +12,7 @@ export function DemoNote({
   className = "",
 }: DemoNoteProps) {
   return (
-    <p className={`flex items-center gap-2 text-micro uppercase text-mute ${className}`}>
+    <p className={`flex items-center gap-2 eyebrow text-mute ${className}`}>
       <span aria-hidden="true" className="inline-block size-1 rounded-full bg-mute" />
       {children}
     </p>

@@ -134,7 +134,7 @@ export function BagDrawer() {
                   <button
                     type="button"
                     onClick={closeBag}
-                    className="mt-4 w-full py-2 text-center text-label uppercase tracking-wide text-mute"
+                    className="mt-4 w-full py-2 text-center eyebrow text-mute"
                   >
                     Continue shopping
                   </button>
