@@ -69,6 +69,8 @@
   --animate-hero-image: hero-image 2.4s var(--ease-luxe) both;
   --animate-rise: rise 1.3s var(--ease-luxe) both;
   --animate-fade-up: fade-up 1.2s var(--ease-luxe) both;
+  /* A slow band of light across the footer wordmark, then a long rest. */
+  --animate-sheen: sheen 9s var(--ease-soft) 3.2s infinite both;
 
   @keyframes hero-image {
     from {
@@ -87,6 +89,16 @@
     }
     to {
       transform: translateY(0);
+    }
+  }
+
+  @keyframes sheen {
+    0% {
+      background-position: 150% 0;
+    }
+    35%,
+    100% {
+      background-position: -50% 0;
     }
   }
 
@@ -230,6 +242,16 @@
       --frame-x: 33%;
       --frame-y: 15%;
     }
+  }
+
+  /* A narrow band of light, clipped to the glyphs it sits over. */
+  .sheen {
+    color: transparent;
+    background-image: linear-gradient(100deg, transparent 42%, #ffffff 50%, transparent 58%);
+    background-size: 250% 100%;
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-clip: text;
   }
 
   /* Fine paper grain for atmosphere on ivory sections. */

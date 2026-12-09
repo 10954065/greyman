@@ -3,6 +3,8 @@ import Link from "next/link";
 
 import { footerGroups, site } from "@/data/site";
 
+import { FooterWordmark } from "./footer-wordmark";
+
 export function SiteFooter() {
   return (
     <footer className="bg-ink text-ivory">
@@ -50,12 +52,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <p
-          aria-hidden="true"
-          className="wordmark mt-24 select-none text-center text-[clamp(1.75rem,9.5vw,10rem)] leading-none text-ivory/90"
-        >
-          Greyman
-        </p>
+        <FooterWordmark />
 
         <div className="mt-14 flex flex-col gap-4 border-t border-ivory/15 pt-8 eyebrow text-ivory/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
