@@ -37,6 +37,10 @@
   --text-lede: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
   --text-lede--line-height: 1.55;
 
+  /* Navigation: Manrope in plain case, no tracking. */
+  --text-nav: 0.875rem;
+  --text-nav--line-height: 1.4;
+
   --text-body: 0.9375rem;
   --text-body--line-height: 1.7;
 

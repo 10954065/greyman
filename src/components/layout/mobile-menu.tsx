@@ -68,7 +68,7 @@ export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
                     href={item.href}
                     onClick={onClose}
                     aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
-                    className="block font-serif text-[clamp(2.75rem,12vw,4rem)] leading-[1.05] font-light aria-[current=page]:italic"
+                    className="block text-[clamp(2rem,9vw,2.75rem)] leading-[1.25] font-light tracking-[-0.015em] decoration-1 underline-offset-[0.18em] aria-[current=page]:underline"
                   >
                     {item.label}
                   </Link>
@@ -82,14 +82,14 @@ export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.35 }}
             >
-              <button type="button" onClick={onSearch} className="flex min-h-11 items-center gap-3 eyebrow">
+              <button type="button" onClick={onSearch} className="flex min-h-11 items-center gap-3 text-nav">
                 <Search className="size-4" strokeWidth={1.5} aria-hidden="true" />
                 Search the collection
               </button>
               <ul className="flex flex-wrap gap-x-8 gap-y-3">
                 {SECONDARY_LINKS.map((item) => (
                   <li key={item.href}>
-                    <Link href={item.href} onClick={onClose} className="eyebrow text-mute">
+                    <Link href={item.href} onClick={onClose} className="text-nav text-mute">
                       {item.label}
                     </Link>
                   </li>
@@ -100,11 +100,11 @@ export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
                   href={site.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 eyebrow"
+                  className="inline-flex items-center gap-1 text-nav"
                 >
                   Instagram <ArrowUpRight className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
                 </a>
-                <p className="eyebrow text-mute">{site.coordinates}</p>
+                <p className="text-nav text-mute">{site.coordinates}</p>
               </div>
             </motion.div>
           </nav>

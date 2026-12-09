@@ -78,7 +78,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
                     <Link
                       href={item.href}
                       aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
-                      className="link-draw eyebrow pb-1"
+                      className="link-draw pb-0.5 text-nav"
                     >
                       {item.label}
                     </Link>
@@ -95,7 +95,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
               <button
                 type="button"
                 onClick={openSearch}
-                className="hidden items-center gap-2 eyebrow lg:inline-flex link-draw pb-1"
+                className="link-draw hidden items-center gap-2 pb-0.5 text-nav lg:inline-flex"
                 aria-label="Search the collection"
               >
                 <Search className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
@@ -108,7 +108,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
                 aria-label={bagLabel}
               >
                 <ShoppingBag className="size-5 lg:hidden" strokeWidth={1.25} aria-hidden="true" />
-                <span className="hidden eyebrow lg:inline">Bag</span>
+                <span className="hidden text-nav lg:inline">Bag</span>
                 <span
                   aria-hidden="true"
                   className={`text-label tabular-nums transition-opacity duration-500 ${
