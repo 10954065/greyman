@@ -5,6 +5,10 @@ import { footerGroups, site } from "@/data/site";
 
 import { FooterWordmark } from "./footer-wordmark";
 
+/** Footer links are set in the serif; Cormorant runs small, so it sits a step above body size. */
+const LINK_CLASS =
+  "link-draw pb-0.5 font-serif text-lede leading-snug font-normal text-ivory/85 transition-colors duration-500 hover:text-ivory";
+
 export function SiteFooter() {
   return (
     <footer className="bg-ink text-ivory">
@@ -23,10 +27,10 @@ export function SiteFooter() {
             {footerGroups.map((group) => (
               <nav key={group.title} aria-label={group.title}>
                 <h2 className="eyebrow text-ivory/50">{group.title}</h2>
-                <ul className="mt-5 space-y-3">
+                <ul className="mt-5 space-y-2.5">
                   {group.links.map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="link-draw pb-0.5 text-body text-ivory/85 hover:text-ivory">
+                      <Link href={link.href} className={LINK_CLASS}>
                         {link.label}
                       </Link>
                     </li>
@@ -36,13 +40,13 @@ export function SiteFooter() {
             ))}
             <div>
               <h2 className="eyebrow text-ivory/50">Follow</h2>
-              <ul className="mt-5 space-y-3">
+              <ul className="mt-5 space-y-2.5">
                 <li>
                   <a
                     href={site.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="link-draw inline-flex items-center gap-1 pb-0.5 text-body text-ivory/85 hover:text-ivory"
+                    className={`${LINK_CLASS} inline-flex items-center gap-1.5`}
                   >
                     Instagram <ArrowUpRight className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
                   </a>
