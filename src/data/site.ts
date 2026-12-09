@@ -25,6 +25,7 @@ export interface NavLink {
 }
 
 export const primaryNav: readonly NavLink[] = [
+  { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
   { label: "Collections", href: "/collections" },
   { label: "Philosophy", href: "/philosophy" },

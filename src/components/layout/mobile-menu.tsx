@@ -3,9 +3,11 @@
 import { ArrowUpRight, Search, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import { primaryNav, site } from "@/data/site";
 import { useModal } from "@/hooks/use-modal";
+import { isActivePath } from "@/lib/navigation";
 
 type MobileMenuProps = {
   isOpen: boolean;
@@ -23,6 +25,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
   const panelRef = useModal(isOpen, onClose);
+  const pathname = usePathname();
 
   return (
     <AnimatePresence>
@@ -64,7 +67,8 @@ export function MobileMenu({ isOpen, onClose, onSearch }: MobileMenuProps) {
                   <Link
                     href={item.href}
                     onClick={onClose}
-                    className="block font-serif text-[clamp(2.75rem,12vw,4rem)] leading-[1.05] font-light"
+                    aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
+                    className="block font-serif text-[clamp(2.75rem,12vw,4rem)] leading-[1.05] font-light aria-[current=page]:italic"
                   >
                     {item.label}
                   </Link>

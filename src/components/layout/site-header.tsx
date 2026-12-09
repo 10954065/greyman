@@ -2,10 +2,12 @@
 
 import { Menu, Search, ShoppingBag } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { primaryNav } from "@/data/site";
 import { useCart } from "@/lib/cart/cart-context";
+import { isActivePath } from "@/lib/navigation";
 
 import { AnnouncementBar } from "./announcement-bar";
 import { MobileMenu } from "./mobile-menu";
@@ -23,6 +25,7 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const { count, isHydrated, openBag } = useCart();
+  const pathname = usePathname();
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
@@ -72,7 +75,11 @@ export function SiteHeader({ overlay = false }: SiteHeaderProps) {
               <ul className="hidden items-center gap-10 lg:flex">
                 {primaryNav.map((item) => (
                   <li key={item.href}>
-                    <Link href={item.href} className="link-draw eyebrow pb-1">
+                    <Link
+                      href={item.href}
+                      aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
+                      className="link-draw eyebrow pb-1"
+                    >
                       {item.label}
                     </Link>
                   </li>
